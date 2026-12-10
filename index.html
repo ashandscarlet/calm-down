@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark only">
+<title>Calm Down</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage" id="stage" aria-label="Calm Down">
+  <div class="scene" aria-hidden="true">
+    <div class="glow glow-warm"></div>
+    <div class="glow glow-teal"></div>
+    <div class="glow glow-blue"></div>
+    <div class="band band-one"></div>
+    <div class="band band-two"></div>
+    <span class="star s1"></span>
+    <span class="star s2"></span>
+    <span class="star s3"></span>
+    <span class="star s4"></span>
+    <span class="star s5"></span>
+    <span class="star s6"></span>
+  </div>
+
+  <section class="view home-view" id="homeView" aria-label="Calm Down home">
+    <div class="orb-wrap" aria-hidden="true"><div class="orb"></div></div>
+    <h1>Take a moment.</h1>
+    <p class="sub">Whatever’s loud right now, it can wait one breath.</p>
+    <button type="button" class="big-btn" id="calmBtn">I’m feeling overwhelmed</button>
+  </section>
+
+  <section class="view calm-view is-hidden" id="calmView" aria-label="A calming statement and breathing guide">
+    <div class="top-row">
+      <button type="button" class="start-btn" id="startBtn">← Start</button>
+      <div class="hint"><span>tap anywhere</span><span>for another</span></div>
+    </div>
+    <p class="statement" id="statement" aria-live="polite"></p>
+    <div class="globe-zone" aria-hidden="true"><div class="globe" id="globe"></div></div>
+    <div class="count-row" aria-hidden="true">
+      <span class="count-label" id="breatheLabel">breathe in</span>
+      <span class="count-digit" id="breatheCount">1</span>
+    </div>
+  </section>
+
+  <span class="version" aria-hidden="true">v5</span>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
