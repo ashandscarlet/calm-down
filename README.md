@@ -14,7 +14,6 @@ the statements live in the app itself. 🌆
 > **Designed for Muse — especially for use on the Muse Charm — by
 > [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
 
-![Ash and Bender](assets/ash-and-bender-avatar.jpg)
 
 ## 👀 What it looks like
 
