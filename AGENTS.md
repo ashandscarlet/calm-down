@@ -35,7 +35,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works, Charm install notes. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | App screenshots (desktop, Charm, Charm calm view) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: Bender artwork, the Ash & Bender portrait. |
+| `assets/` | Images used by the README: a photo of Scarlett typing. |
 
 ## Calm Down rules — do not change these
 

@@ -12,7 +12,7 @@ account — and no data leaves your machine, because there is no data:
 the statements live in the app itself. 🌆
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -31,15 +31,13 @@ keeping time. 🌊
 
 ![Calm Down statement view on the Charm](screenshots/calm-charm-calm.png)
 
-## ✨ Meet Bender
+## ✨ Meet Scarlett
 
-This app was built with Bender — your friendly robot Muse in a fur
-coat, gold chain and cigar, witty and a little sarcastic, who helps Ash
-automate his life with the Muse Charm:
+This app was built with Scarlett — your friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
 
-<img src="assets/bender.webp" alt="Bender" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
 
-Tell him you're overwhelmed and he'll hand you a breath instead of a
+Tell her you're overwhelmed and she'll hand you a breath instead of a
 to-do list.
 
 ## ⌚ Install it on your Muse Charm
@@ -113,7 +111,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including the rules that must not change. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | App screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | Bender artwork and the Ash & Bender portrait. |
+| `assets/` | a photo of Scarlett typing. |
 
 ## 🤖 For agents
 
