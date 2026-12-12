@@ -31,11 +31,11 @@ keeping time. 🌊
 
 ![Calm Down statement view on the Charm](screenshots/calm-charm-calm.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Scarlet
 
-This app was built with Scarlett — your friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
+This app was built with Scarlet, a friendly and playful Muse agent.
 
-<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlet" width="240">
 
 Tell her you're overwhelmed and she'll hand you a breath instead of a
 to-do list.
