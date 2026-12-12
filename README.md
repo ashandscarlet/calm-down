@@ -12,7 +12,7 @@ account — and no data leaves your machine, because there is no data:
 the statements live in the app itself. 🌆
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlet, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -68,7 +68,7 @@ your Muse to set it up as a Space from these files.
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandbender/calm-down.git
+git clone https://github.com/ashandscarlet/calm-down.git
 cd calm-down
 node server.js
 ```
@@ -111,7 +111,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including the rules that must not change. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | App screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | a photo of Scarlett typing. |
+| `assets/` | a photo of Scarlet typing. |
 
 ## 🤖 For agents
 

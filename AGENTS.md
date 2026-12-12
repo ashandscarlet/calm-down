@@ -12,7 +12,7 @@ no server data, no external requests, no images in the app itself.
 ## Clone and run
 
 ```bash
-git clone https://github.com/ashandbender/calm-down.git
+git clone https://github.com/ashandscarlet/calm-down.git
 cd calm-down
 node server.js
 ```
@@ -35,7 +35,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works, Charm install notes. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | App screenshots (desktop, Charm, Charm calm view) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: a photo of Scarlett typing. |
+| `assets/` | Images used by the README: a photo of Scarlet typing. |
 
 ## Calm Down rules — do not change these
 
